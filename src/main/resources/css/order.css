@@ -1,0 +1,3 @@
+.page-order .page-title { -fx-text-fill: #145E4D; }
+.page-order .card { -fx-border-color: #B9E0D2; -fx-border-width: 0 0 0 4; }
+.page-order .btn-primary { -fx-background-color: #145E4D; }

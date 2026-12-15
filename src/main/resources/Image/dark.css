@@ -1,0 +1,80 @@
+/* Dark mode: root එකට "dark-mode" class එක දෙන විට පමණක් වැඩ කරයි */
+.dark-mode {
+    -fx-background-color: #1b1f1e;
+}
+
+.dark-mode .content-area,
+.dark-mode .page,
+.dark-mode .sidebar-scroll,
+.dark-mode .sidebar-scroll > .viewport,
+.dark-mode .scroll-pane > .viewport {
+    -fx-background-color: #1b1f1e;
+}
+
+.dark-mode .stat-card,
+.dark-mode .chart-box,
+.dark-mode .table-box {
+    -fx-background-color: #2a2f2e;
+    -fx-background-radius: 10;
+}
+
+.dark-mode .label {
+    -fx-text-fill: #e6ecea;
+}
+
+.dark-mode .page-title,
+.dark-mode .section-title,
+.dark-mode .stat-value {
+    -fx-text-fill: #7fd6be;
+}
+
+.dark-mode .text-field,
+.dark-mode .password-field,
+.dark-mode .combo-box-base,
+.dark-mode .date-picker {
+    -fx-background-color: #2a2f2e;
+    -fx-text-fill: #e6ecea;
+    -fx-prompt-text-fill: #8a9592;
+    -fx-border-color: #3d4644;
+}
+
+.dark-mode .combo-box-popup .list-view,
+.dark-mode .list-view {
+    -fx-background-color: #2a2f2e;
+}
+
+.dark-mode .list-cell {
+    -fx-background-color: #2a2f2e;
+    -fx-text-fill: #e6ecea;
+}
+
+.dark-mode .table-view {
+    -fx-background-color: #2a2f2e;
+    -fx-table-cell-border-color: #3d4644;
+}
+
+.dark-mode .table-view .column-header-background,
+.dark-mode .table-view .column-header {
+    -fx-background-color: #343b39;
+}
+
+.dark-mode .table-row-cell {
+    -fx-background-color: #2a2f2e;
+}
+
+.dark-mode .table-row-cell:odd {
+    -fx-background-color: #2f3634;
+}
+
+.dark-mode .table-row-cell:selected {
+    -fx-background-color: #3d6b5e;
+}
+
+.dark-mode .table-cell {
+    -fx-text-fill: #e6ecea;
+}
+
+.dark-mode .tooltip {
+    -fx-background-color: #343b39;
+    -fx-text-fill: #e6ecea;
+}

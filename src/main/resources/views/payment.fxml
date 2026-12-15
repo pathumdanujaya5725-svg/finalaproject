@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      spacing="20.0" styleClass="page page-payment">
+    <padding>
+        <Insets bottom="28.0" left="28.0" right="28.0" top="28.0" />
+    </padding>
+
+    <Label styleClass="page-title" text="Payment" />
+
+    <HBox alignment="CENTER_LEFT" spacing="12.0">
+        <TextField fx:id="txtPaymentId" editable="false" promptText="Payment ID" prefWidth="120.0" />
+        <ComboBox fx:id="cmbOrder" promptText="Select order" prefWidth="420.0" />
+        <ComboBox fx:id="cmbMethod" promptText="Payment method" prefWidth="200.0" />
+        <TextField fx:id="txtAmount" promptText="Amount" prefWidth="180.0" />
+    </HBox>
+
+    <Label fx:id="lblBalance" text="Select an order to see its balance." />
+
+    <HBox alignment="CENTER_LEFT" spacing="12.0">
+        <Button fx:id="btnSave" styleClass="btn btn-primary" text="Save" />
+        <Button fx:id="btnUpdate" styleClass="btn btn-primary" text="Update" />
+        <Button fx:id="btnDelete" styleClass="btn btn-danger" text="Delete" />
+        <Button fx:id="btnClear" styleClass="btn btn-muted" text="Clear" />
+    </HBox>
+
+    <TableView fx:id="tblPayments" VBox.vgrow="ALWAYS" styleClass="table-view" />
+</VBox>

@@ -1,0 +1,4 @@
+.page-inventory .page-title { -fx-text-fill: #B7791F; }
+.page-inventory .card { -fx-border-color: #F6E3B4; -fx-border-width: 0 0 0 4; }
+.page-inventory .btn-primary { -fx-background-color: #D08A1C; }
+.page-inventory .table-view .table-row-cell:selected { -fx-background-color: #FDF3DC; }

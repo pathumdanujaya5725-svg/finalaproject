@@ -1,0 +1,18 @@
+.page { -fx-background-color: #F4F7F6; -fx-padding: 28; -fx-spacing: 20; }
+.page-title { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #0B3B33; }
+.card { -fx-background-color: white; -fx-background-radius: 16; -fx-padding: 20;
+        -fx-effect: dropshadow(gaussian, rgba(11,59,51,0.08), 14, 0, 0, 4); }
+.field-label { -fx-text-fill: #6B7280; -fx-font-size: 12px; }
+.text-field, .password-field, .combo-box-base, .date-picker, .text-area {
+    -fx-background-color: white; -fx-background-radius: 8;
+    -fx-border-color: #CBD5D1; -fx-border-radius: 8; -fx-padding: 8 10; }
+.btn { -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 13px;
+       -fx-background-radius: 8; -fx-padding: 9 18; -fx-cursor: hand; }
+.btn-primary { -fx-background-color: #1B7A64; }
+.btn-primary:hover { -fx-background-color: #145E4D; }
+.btn-danger { -fx-background-color: #E5484D; }
+.btn-muted { -fx-background-color: #6B7280; }
+.table-view { -fx-background-color: white; -fx-background-radius: 12; -fx-border-color: transparent; }
+.table-view .column-header-background { -fx-background-color: #E6F4EF; }
+.table-view .column-header .label { -fx-text-fill: #0B3B33; -fx-font-weight: bold; }
+.table-view .table-row-cell:selected { -fx-background-color: #D1EDE3; }

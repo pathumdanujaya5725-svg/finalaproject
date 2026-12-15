@@ -1,0 +1,3 @@
+.page-customer .page-title { -fx-text-fill: #3D8B6E; }
+.page-customer .card { -fx-border-color: #D5EBE2; -fx-border-width: 0 0 0 4; }
+.page-customer .btn-primary { -fx-background-color: #3D8B6E; }

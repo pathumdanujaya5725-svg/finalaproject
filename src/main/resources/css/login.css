@@ -1,0 +1,36 @@
+.login-card { -fx-background-color: white; -fx-background-radius: 20; -fx-padding: 40;
+              -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 30, 0, 0, 8); }
+.login-input { -fx-background-radius: 8; -fx-border-radius: 8; -fx-border-color: #CBD5D1; -fx-padding: 10 12; }
+.primary-button { -fx-background-color: #1B7A64; -fx-text-fill: white; -fx-font-weight: bold;
+                  -fx-background-radius: 8; -fx-padding: 11 20; -fx-cursor: hand; }
+.primary-button:hover { -fx-background-color: #145E4D; }
+.welcome-title { -fx-text-fill: white; -fx-font-size: 26px; -fx-font-weight: bold; }
+
+/* ---------- Register form: compact fields, centered ---------- */
+.register-root {
+    -fx-padding: 24 32 24 32;
+    -fx-spacing: 10;
+}
+
+.register-root .page-title {
+    -fx-font-size: 22px;
+}
+
+.register-root .welcome-text {
+    -fx-font-size: 12px;
+    -fx-wrap-text: true;
+}
+
+.register-root .login-input,
+.register-root .combo-box-base {
+    -fx-pref-width: 300px;
+    -fx-max-width: 300px;
+    -fx-pref-height: 34px;
+    -fx-font-size: 13px;
+    -fx-padding: 6 10 6 10;
+}
+
+.register-root .btn {
+    -fx-font-size: 12px;
+    -fx-padding: 7 16 7 16;
+}

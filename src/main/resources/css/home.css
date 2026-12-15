@@ -1,0 +1,238 @@
+/* ---------- Header: dark emerald bar ---------- */
+.page-home .header-bar {
+    -fx-background-color: linear-gradient(to right, #0B3B33, #145E4D);
+    -fx-padding: 14 28 14 28;
+    -fx-effect: dropshadow(gaussian, rgba(11,59,51,0.25), 12, 0, 0, 3);
+}
+
+.page-home .header-bar .page-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.page-home .header-bar .welcome-text {
+    -fx-text-fill: #D1EDE3;
+    -fx-font-size: 13px;
+}
+
+.page-home .header-bar .brand-logo {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 6, 0, 0, 1);
+}
+
+.page-home .header-bar .btn-muted {
+    -fx-background-color: rgba(255,255,255,0.14);
+    -fx-border-color: rgba(255,255,255,0.35);
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.page-home .header-bar .btn-muted:hover {
+    -fx-background-color: rgba(255,255,255,0.24);
+}
+
+/* ---------- Sidebar ---------- */
+.page-home .sidebar {
+    -fx-background-color: linear-gradient(to bottom, #0B3B33, #145E4D);
+    -fx-padding: 24 16 24 16;
+    -fx-spacing: 10;
+}
+
+/* Sidebar scroll pane: background transparent */
+.page-home .sidebar-scroll,
+.page-home .sidebar-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+/* Normal sidebar buttons:*/
+.page-home .sidebar-button {
+    -fx-background-color: linear-gradient(to right, #1B7A64, #22A07F);
+    -fx-background-radius: 12;
+    -fx-border-color: rgba(94,224,188,0.45);
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 12 18 12 18;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(34,160,127,0.30), 8, 0, 0, 2);
+}
+
+.page-home .sidebar-button:hover {
+    -fx-background-color: linear-gradient(to right, #22A07F, #2BC29A);
+    -fx-border-color: #5EE0BC;
+    -fx-text-fill: white;
+}
+
+/* Active (select කළ button) */
+.page-home .sidebar-button-active {
+    -fx-background-color: linear-gradient(to right, #1B7A64, #22A07F);
+    -fx-border-color: #A7F3D0;
+    -fx-border-width: 2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(94,224,188,0.70), 14, 0, 0, 3);
+}
+
+/* ---------- Logout button: light red  */
+.page-home .sidebar .sidebar-button.btn-logout {
+    -fx-background-color: #FECACA;
+    -fx-border-color: #F87171;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-text-fill: #7F1D1D;
+    -fx-font-weight: bold;
+    -fx-effect: none;
+    -fx-opacity: 1;
+}
+
+.page-home .sidebar .sidebar-button.btn-logout:hover {
+    -fx-background-color: #FCA5A5;
+    -fx-border-color: #DC2626;
+    -fx-text-fill: #450A0A;
+    -fx-effect: none;
+}
+/* ---------- Dashboard center: background photo ---------- */
+.page-home .scroll-pane,
+.page-home .scroll-pane > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.page-home .content-area {
+    -fx-background-image: url("/Image/dashboard-bg.jpg");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+/* ---------- Stat cards ---------- */
+.page-home .stat-card {
+    -fx-background-color: #9FE2BF;
+    -fx-background-radius: 16;
+    -fx-padding: 20 24 20 24;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.10), 14, 0, 0, 4);
+}
+
+.page-home .stat-title {
+    -fx-text-fill: #374151;
+    -fx-font-size: 13px;
+}
+
+.page-home .stat-value {
+    -fx-text-fill: #0B3B33;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+
+.page-home .stat-note {
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 12px;
+}
+
+/* Stat card colours (card-1 ... card-6) */
+.page-home .stat-card.card-1 { -fx-background-color: #DBEAFE; }  /* Total Customers */
+.page-home .stat-card.card-2 { -fx-background-color: #DCFCE7; }  /* Today's Orders */
+.page-home .stat-card.card-3 { -fx-background-color: #FEF3C7; }  /* Pending Services */
+.page-home .stat-card.card-4 { -fx-background-color: #EDE9FE; }  /* Total Products */
+.page-home .stat-card.card-5 { -fx-background-color: #FEE2E2; }  /* Low Stock Items */
+.page-home .stat-card.card-6 { -fx-background-color: #CCFBF1; }  /* Today's Sales */
+
+/* ---------- Chart and table boxes ---------- */
+.page-home .chart-box,
+.page-home .table-box {
+    -fx-background-color: rgba(255,255,255,0.93);
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 12, 0, 0, 3);
+}
+
+.page-home .section-title {
+    -fx-text-fill: #0B3B33;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.page-home .table-header {
+    -fx-text-fill: #0B3B33;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.page-home .table-cell {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 13px;
+}
+
+.page-home .status-label {
+    -fx-text-fill: #15803D;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Earnings chart (reference style) ---------- */
+.page-home .chart-box .chart-plot-background {
+    -fx-background-color: transparent;
+}
+
+/* Smooth line */
+.page-home .chart-box .chart-series-line {
+    -fx-stroke: #1B7A64;
+    -fx-stroke-width: 3px;
+}
+
+/* Interpolated points: hidden */
+.page-home .chart-box .chart-symbol {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-background-insets: 0;
+}
+
+/* Real month points: white dot with green border */
+.page-home .chart-box .chart-symbol.month-point {
+    -fx-background-color: #1B7A64, white;
+    -fx-background-insets: 0, 2;
+    -fx-background-radius: 6px;
+    -fx-padding: 4px;
+}
+
+.page-home .chart-box .chart-symbol.month-point:hover {
+    -fx-background-color: #145E4D, #E6F4EF;
+}
+
+/* Dashed horizontal grid lines */
+.page-home .chart-box .chart-horizontal-grid-lines {
+    -fx-stroke: #D1D5DB;
+    -fx-stroke-width: 1px;
+    -fx-stroke-dash-array: 6 6;
+}
+
+.page-home .chart-box .chart-vertical-grid-lines {
+    -fx-stroke: transparent;
+}
+
+/* Axis labels (month names and values) */
+.page-home .chart-box .axis {
+    -fx-tick-label-fill: #6B7280;
+    -fx-tick-label-font-size: 11px;
+    -fx-tick-length: 0;
+}
+
+.page-home .chart-box .axis-line,
+.page-home .chart-box .chart-axis-line {
+    -fx-stroke: transparent;
+}
+
+/* Tooltip: dark, like the reference */
+.tooltip {
+    -fx-background-color: #111827;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 6 10 6 10;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}

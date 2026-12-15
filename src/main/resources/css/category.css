@@ -1,0 +1,3 @@
+.page-category .page-title { -fx-text-fill: #1B7A64; }
+.page-category .card { -fx-border-color: #D1EDE3; -fx-border-width: 0 0 0 4; }
+.page-category .btn-primary { -fx-background-color: #1B7A64; }

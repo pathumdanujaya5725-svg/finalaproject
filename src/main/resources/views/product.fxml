@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      spacing="16.0" styleClass="page page-product">
+    <padding>
+        <Insets bottom="28.0" left="28.0" right="28.0" top="28.0" />
+    </padding>
+
+    <Label styleClass="page-title" text="Product" />
+
+    
+    <HBox alignment="CENTER_LEFT" spacing="12.0">
+        <TextField promptText="ID" disable="true" prefWidth="90.0" />
+        <TextField promptText="Product name" prefWidth="300.0" />
+        <ComboBox promptText="Category" prefWidth="260.0" />
+        <ComboBox promptText="Gender" prefWidth="170.0" />
+    </HBox>
+
+    
+    <HBox alignment="CENTER_LEFT" spacing="14.0">
+        <Label text="Sizes:" />
+        <CheckBox text="S" />
+        <CheckBox text="M" />
+        <CheckBox text="L" />
+        <CheckBox text="XL" />
+        <CheckBox text="XXL" />
+        <CheckBox text="ALL SIZES" />
+    </HBox>
+
+    
+    <HBox alignment="CENTER_LEFT" spacing="12.0">
+        <TextField promptText="Price" prefWidth="170.0" />
+        <TextField promptText="Barcode" prefWidth="300.0" />
+        <ComboBox promptText="Available" prefWidth="220.0" />
+    </HBox>
+
+    
+    <Label text="Colors:" />
+    <HBox alignment="CENTER_LEFT" spacing="12.0">
+        <TextField promptText="Color (e.g. Red or #8B4513)" prefWidth="300.0" />
+        <ColorPicker />
+        <Button styleClass="btn btn-primary" text="Add Color" />
+        <Button styleClass="btn btn-danger" text="Remove Color" />
+    </HBox>
+    <ListView prefHeight="60.0" orientation="HORIZONTAL" />
+
+ 
+    <HBox alignment="CENTER_LEFT" spacing="12.0">
+        <Button styleClass="btn btn-primary" text="Save" />
+        <Button styleClass="btn btn-primary" text="Update" />
+        <Button styleClass="btn btn-danger" text="Delete" />
+        <Button styleClass="btn btn-muted" text="Clear" />
+    </HBox>
+
+
+    <TableView VBox.vgrow="ALWAYS" styleClass="table-view">
+        <columns>
+            <TableColumn prefWidth="60.0" text="ID" />
+            <TableColumn prefWidth="160.0" text="Name" />
+            <TableColumn prefWidth="140.0" text="Category" />
+            <TableColumn prefWidth="100.0" text="Gender" />
+            <TableColumn prefWidth="140.0" text="Sizes" />
+            <TableColumn prefWidth="160.0" text="Colors" />
+            <TableColumn prefWidth="100.0" text="Price" />
+            <TableColumn prefWidth="120.0" text="Barcode" />
+            <TableColumn prefWidth="120.0" text="Availability" />
+        </columns>
+    </TableView>
+</VBox>

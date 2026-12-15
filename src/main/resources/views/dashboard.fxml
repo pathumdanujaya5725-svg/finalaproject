@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="700.0" prefWidth="1200.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="18.0" styleClass="header-bar">
+            <padding>
+                <Insets bottom="18.0" left="28.0" right="28.0" top="18.0" />
+            </padding>
+            <Label styleClass="page-title" text="Dashboard" />
+            <Label styleClass="welcome-text" text="Welcome Admin (Manager)" />
+            <Button styleClass="btn btn-muted" text="Logout" />
+        </HBox>
+    </top>
+
+    <left>
+        <VBox prefWidth="230.0" spacing="10.0" styleClass="sidebar">
+            <padding>
+                <Insets bottom="24.0" left="16.0" right="16.0" top="24.0" />
+            </padding>
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button sidebar-button-active" text="Dashboard" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Category" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Supplier" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Customer" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Product" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Inventory" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Order" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Payment" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Service Request" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Supplier Delivery" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Return / Exchange" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Employee" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button" text="Settings" />
+            <Button maxWidth="Infinity" prefHeight="44.0" styleClass="sidebar-button btn-logout" text="Logout" />
+        </VBox>
+    </left>
+
+    <center>
+        <VBox fx:id="dashboardView" spacing="24.0" styleClass="content-area">
+            <padding>
+                <Insets bottom="28.0" left="28.0" right="28.0" top="28.0" />
+            </padding>
+
+            <!-- Row 1: 4 stat cards -->
+            <HBox spacing="20.0">
+                <VBox spacing="8.0" styleClass="stat-card" HBox.hgrow="ALWAYS" maxWidth="Infinity">
+                    <padding>
+                        <Insets bottom="20.0" left="24.0" right="24.0" top="20.0" />
+                    </padding>
+                    <Label styleClass="stat-title" text="Total Customers" />
+                    <Label styleClass="stat-value" text="1" />
+                    <Label styleClass="stat-note" text="Registered customers" />
+                </VBox>
+                <VBox spacing="8.0" styleClass="stat-card" HBox.hgrow="ALWAYS" maxWidth="Infinity">
+                    <padding>
+                        <Insets bottom="20.0" left="24.0" right="24.0" top="20.0" />
+                    </padding>
+                    <Label styleClass="stat-title" text="Today's Orders" />
+                    <Label styleClass="stat-value" text="0" />
+                    <Label styleClass="stat-note" text="Orders placed today" />
+                </VBox>
+                <VBox spacing="8.0" styleClass="stat-card" HBox.hgrow="ALWAYS" maxWidth="Infinity">
+                    <padding>
+                        <Insets bottom="20.0" left="24.0" right="24.0" top="20.0" />
+                    </padding>
+                    <Label styleClass="stat-title" text="Pending Services" />
+                    <Label styleClass="stat-value" text="0" />
+                    <Label styleClass="stat-note" text="Service requests waiting" />
+                </VBox>
+                <VBox spacing="8.0" styleClass="stat-card" HBox.hgrow="ALWAYS" maxWidth="Infinity">
+                    <padding>
+                        <Insets bottom="20.0" left="24.0" right="24.0" top="20.0" />
+                    </padding>
+                    <Label styleClass="stat-title" text="Total Products" />
+                    <Label styleClass="stat-value" text="2" />
+                    <Label styleClass="stat-note" text="Products in catalog" />
+                </VBox>
+            </HBox>
+
+            <!-- Row 2: 2 stat cards -->
+            <HBox spacing="20.0">
+                <VBox spacing="8.0" styleClass="stat-card" HBox.hgrow="ALWAYS" maxWidth="Infinity">
+                    <padding>
+                        <Insets bottom="20.0" left="24.0" right="24.0" top="20.0" />
+                    </padding>
+                    <Label styleClass="stat-title" text="Low Stock Items" />
+                    <Label styleClass="stat-value" text="0" />
+                    <Label styleClass="stat-note" text="Stock at or below reorder level" />
+                </VBox>
+                <VBox spacing="8.0" styleClass="stat-card" HBox.hgrow="ALWAYS" maxWidth="Infinity">
+                    <padding>
+                        <Insets bottom="20.0" left="24.0" right="24.0" top="20.0" />
+                    </padding>
+                    <Label styleClass="stat-title" text="Today's Sales" />
+                    <Label styleClass="stat-value" text="0.00" />
+                    <Label styleClass="stat-note" text="Orders today (excl. cancelled)" />
+                </VBox>
+            </HBox>
+
+            <!-- Earnings chart -->
+            <VBox spacing="12.0" styleClass="chart-box">
+                <padding>
+                    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+                </padding>
+                <Label styleClass="section-title" text="Earnings" />
+                <LineChart legendVisible="false" createSymbols="false" animated="false" prefHeight="320.0">
+                    <xAxis>
+                        <CategoryAxis side="BOTTOM" />
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis side="LEFT" />
+                    </yAxis>
+                </LineChart>
+            </VBox>
+
+            <!-- Top Selling table -->
+            <VBox spacing="12.0" styleClass="table-box">
+                <padding>
+                    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+                </padding>
+                <Label styleClass="section-title" text="Top Selling" />
+                <TableView prefHeight="200.0">
+                    <columns>
+                        <TableColumn prefWidth="250.0" text="Name" />
+                        <TableColumn prefWidth="200.0" text="Category" />
+                        <TableColumn prefWidth="150.0" text="Status" />
+                        <TableColumn prefWidth="120.0" text="Sold" />
+                        <TableColumn prefWidth="150.0" text="Total sales" />
+                    </columns>
+                </TableView>
+            </VBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>
